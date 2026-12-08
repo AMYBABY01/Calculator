@@ -19,3 +19,5 @@ def calculate(operation, num1, num2):
         return "Invalid operation"
 
     return f"The result is: {result}"
+
+
